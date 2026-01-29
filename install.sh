@@ -1,7 +1,7 @@
 #!/bin/bash
 
 # --- Configuration ---
-REPO_URL="https://github.com/your_username/your_dotfiles_repo.git" # TODO: Replace with your actual GitHub repository URL
+REPO_URL="https://github.com/chrismipi/setup.git"
 INSTALL_DIR="$HOME/.dotfiles" # Or any other preferred installation directory
 
 # --- Helper Functions ---
